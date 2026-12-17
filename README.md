@@ -10,7 +10,7 @@ Open `index.html` in a browser, or serve this folder with any static web server.
 
 The site is a static `index.html` page and does not need a build step. In the repository's **Settings → Pages**, choose **Deploy from a branch**, select `main` and the `/ (root)` folder, then save. GitHub Pages will publish the site at:
 
-https://lodhwaal.github.io/typing-practice-/
+https://lodhwaal.github.io/typomock/
 
 ## Scoring
 
